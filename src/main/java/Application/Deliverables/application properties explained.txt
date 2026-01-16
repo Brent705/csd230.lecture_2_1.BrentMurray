@@ -1,0 +1,35 @@
+spring.application.name=Application
+
+This line names the application and it is called Application in this instance
+
+#spring.jpa.hibernate.ddl-auto=create-drop
+
+This line creates tables when the app is ran and deletes them when it is shut down.  Although it is commented out so this line doesn't matter.
+
+spring.jpa.hibernate.ddl-auto=create
+
+This line deletes the current tables and creates new ones when the app is ran
+
+spring.datasource.url=jdbc:mysql://localhost:3307/csd230
+
+This line tells it to use MySQL, on a localhost (port 3307) and the database is called csd230
+
+spring.datasource.username=root
+
+root is the MySQL admin account
+
+spring.datasource.password=itstudies12345
+
+The password is itstudies12345
+
+spring.datasource.driver-class-name=com.mysql.cj.jdbc.Driver
+
+Tells Java to use the JDBC driver
+
+spring.jpa.show-sql: true
+
+Shows the SQL commands in the terminal
+
+spring.jpa.properties.hibernate.dialect=org.hibernate.dialect.MySQLDialect
+
+This line ensures it uses MySQL dialect
